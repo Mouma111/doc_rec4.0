@@ -1,0 +1,70 @@
+[
+    {
+        "id": "1",
+        "name": "Dr. Amit Sharma",
+        "specialization": "Dermatologist",
+        "diseases": [
+            "acne",
+            "eczema"
+        ],
+        "city": "Kolkata",
+        "experience": 10,
+        "rating": 4.5
+    },
+    {
+        "id": "2",
+        "name": "Dr. Priya Singh",
+        "specialization": "Dermatologist",
+        "diseases": [
+            "psoriasis",
+            "acne"
+        ],
+        "city": "Delhi",
+        "experience": 8,
+        "rating": 4.2
+    },
+    {
+        "id": "3",
+        "name": "Dr. Rohan Mehta",
+        "specialization": "Dermatologist",
+        "diseases": [
+            "fungal infection"
+        ],
+        "city": "Mumbai",
+        "experience": 12,
+        "rating": 4.7
+    },
+    {
+        "name": "Somparna G",
+        "specialization": "Dermat",
+        "diseases": [
+            "acne"
+        ],
+        "city": "Kolkata",
+        "experience": 12,
+        "rating": 4.9,
+        "id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18"
+    },
+    {
+        "name": "Ashmi S",
+        "specialization": "Dermat",
+        "diseases": [
+            "acne"
+        ],
+        "city": "Kolkata",
+        "experience": 2,
+        "rating": 4.8,
+        "id": "35b2a934-1842-4d08-8929-f524fe597e0a"
+    },
+    {
+        "name": "Avilasa M",
+        "specialization": "Dermat",
+        "diseases": [
+            "acne"
+        ],
+        "city": "Kolkata",
+        "experience": 3,
+        "rating": 4.7,
+        "id": "22"
+    }
+]

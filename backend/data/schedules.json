@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2026-04-29",
+        "time": "6pm-9pm",
+        "max_patients": 4,
+        "id": "bba4f632-3d3f-4985-b85d-bff3e69a4fa4",
+        "doctor_id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18",
+        "booked": 3
+    },
+    {
+        "date": "2026-05-01",
+        "time": "4pm-5pm",
+        "max_patients": 3,
+        "id": "a4034d91-0c9c-44a9-a4e9-9b18cf753730",
+        "doctor_id": "b971a8f1-be57-4868-a76b-dd7161117b44",
+        "booked": 0
+    },
+    {
+        "date": "2026-04-29",
+        "time": "3pm-5pm",
+        "max_patients": 4,
+        "id": "fd52befc-1662-45f7-b71b-0b3f0e10fa65",
+        "doctor_id": "a13359bc-8ce6-406a-8f27-49d32d3293cc",
+        "booked": 0
+    }
+]

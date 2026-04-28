@@ -1,0 +1,38 @@
+[
+    {
+        "username": "a1",
+        "password": "111",
+        "role": "admin",
+        "id": "bce0f2b1-2c6c-4c08-a03b-0eba56ed4bda"
+    },
+    {
+        "username": "Somparna G",
+        "password": "111",
+        "role": "doctor",
+        "id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18"
+    },
+    {
+        "username": "p1",
+        "password": "111",
+        "role": "patient",
+        "id": "02c092f0-6c2b-42f1-9d41-4cfce2005f9b"
+    },
+    {
+        "username": "Ashmi S",
+        "password": "111",
+        "role": "doctor",
+        "id": "b971a8f1-be57-4868-a76b-dd7161117b44"
+    },
+    {
+        "username": "Avilasa M",
+        "password": "111",
+        "role": "doctor",
+        "id": "a13359bc-8ce6-406a-8f27-49d32d3293cc"
+    },
+    {
+        "username": "Mouma B",
+        "password": "111",
+        "role": "doctor",
+        "id": "d19ee60b-1d79-424d-ab43-495639c4a176"
+    }
+]

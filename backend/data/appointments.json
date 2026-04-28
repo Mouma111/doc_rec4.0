@@ -1,0 +1,20 @@
+[
+    {
+        "id": "be53cf0e-2dd1-4607-8dce-fb50255f3553",
+        "patient_id": "02c092f0-6c2b-42f1-9d41-4cfce2005f9b",
+        "doctor_id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18",
+        "schedule_id": "bba4f632-3d3f-4985-b85d-bff3e69a4fa4"
+    },
+    {
+        "id": "d7ee931c-5fde-4fd8-8090-e761b3d68776",
+        "patient_id": "02c092f0-6c2b-42f1-9d41-4cfce2005f9b",
+        "doctor_id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18",
+        "schedule_id": "bba4f632-3d3f-4985-b85d-bff3e69a4fa4"
+    },
+    {
+        "id": "d5bb1b7d-6ea2-4db6-96b4-042b5dd15cae",
+        "patient_id": "02c092f0-6c2b-42f1-9d41-4cfce2005f9b",
+        "doctor_id": "3d71a986-9fac-4f8f-8bf1-e3b10f017c18",
+        "schedule_id": "bba4f632-3d3f-4985-b85d-bff3e69a4fa4"
+    }
+]
